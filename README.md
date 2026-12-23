@@ -1,5 +1,5 @@
-# SnapLedger: AI Receipt & Expense Scanner: Privacy Policy
+# Sunny Receipt Scanner & Budget: Privacy Policy
 
-Privacy policy for the Android app **SnapLedger: AI Receipt & Expense Scanner** (`com.umairapps.snapledger`).
+Privacy policy for the Android app **Sunny Receipt Scanner & Budget** (`com.umairapps.sunnyreceipt`).
 
-Live page: https://umairjm.github.io/snapledger-policy/
+Live page: https://umairjm.github.io/sunnyreceipt-policy/
